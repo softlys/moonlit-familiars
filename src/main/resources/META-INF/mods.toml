@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+[[mods]]
+modId="moonlit_familiars"
+version="1.0.0"
+displayName="Moonlit Familiars"
+authors="softlys"
+description="Bond with a tamed cat, wolf or horse to unlock a protective aura and stronger companion abilities."
+[[dependencies.moonlit_familiars]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.20,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.moonlit_familiars]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

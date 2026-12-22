@@ -3,8 +3,9 @@ loaderVersion="[47,)"
 license="All rights reserved"
 [[mods]]
 modId="moonlit_familiars"
-version="1.0.0"
+version="1.1.0"
 displayName="Moonlit Familiars"
+logoFile="badge.png"
 authors="softlys"
 description="Bond with a tamed cat, wolf or horse to unlock a protective aura and stronger companion abilities."
 [[dependencies.moonlit_familiars]]

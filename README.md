@@ -2,11 +2,19 @@
 
 Bond with a tamed cat, wolf or horse to unlock a protective aura and stronger companion abilities.
 
-[Download the Forge JAR](https://github.com/softlys/moonlit-familiars/releases/download/v1.0.0/moonlit_familiars-1.0.0.jar) · [Java source and tests](src/main/java/dev/softlys/moonlit_familiars/MoonlitFamiliars.java)
+[Download the Forge JAR](https://github.com/softlys/moonlit-familiars/releases/download/v1.1.0/moonlit_familiars-1.1.0.jar) · [Java source and tests](src/main/java/dev/softlys/moonlit_familiars/MoonlitFamiliars.java)
+
+![Moonlit Familiars art](art/preview.png)
+
+[Technical audit](docs/AUDIT.md) · [Design case](docs/CASE_STUDY.md) · [Test record](QA_REPORT.md) · [Release notes](CHANGELOG.md)
+
+## What's new in 1.1
+
+After training, travel at least 32 blocks from the training point with your companion in the same dimension. Stay within six blocks of the animal for the trail check. A chime signals an early end to the training cooldown. You still need a shard for the next rank.
 
 ## Play
 
-Use **Minecraft Java 1.20.1**, **Forge 47.4.20** and Java 17. Copy the JAR into the mods directory of your Forge profile. For multiplayer install the same version on the server and clients. Try it in a new test world first.
+Use **Minecraft Java 1.20.1**, **Forge 47.4.20** and Java 17. Copy the JAR into the mods directory of your Forge profile. For multiplayer install the same version on the server and clients. Try it in a new test world first. This mod runs independently and requires no other gameplay mods. Replace any previous version before launching.
 
 Crouch and use an amethyst shard on your own tamed cat, wolf or horse. Each accepted shard adds a trust level, up to 10. Training has a one-minute cooldown per pet. The bond stays on the animal when it unloads. A visible particle pulse signals an active companion.
 
@@ -25,4 +33,8 @@ gradle build
 gradle runGameTestServer
 ```
 
-The first build downloads Forge and the official mappings. The reobfuscated mod is in `build/libs/moonlit_familiars-1.0.0.jar`. The GameTest server uses the included 5 × 5 fixture. Test cases include `ownerAndCooldown`, `catAura`. They exercise selected rules, not a complete multiplayer playthrough.
+The first build downloads Forge and the official mappings. The reobfuscated mod is in `build/libs/moonlit_familiars-1.1.0.jar`. The GameTest server uses the included 5 × 5 fixture. See the QA report for coverage and outstanding playtests.
+
+## Art and sound
+
+The preview above uses the shipped pixel artwork. The editable palette, layer coordinates and three-note score are in [art/source](art/source). The mod loads its finished resources from [src/main/resources](src/main/resources). See the [contribution guide](CONTRIBUTING.md) to regenerate them.
